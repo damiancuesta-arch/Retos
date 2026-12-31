@@ -4,13 +4,20 @@ import { decks, type CardDef } from "../data/decks.ts";
 import { createDeck, createDecks, eligible, pickOther, renderCard, shuffle } from "./game.ts";
 
 const card = (id: string, extra: Partial<CardDef> = {}): CardDef => ({
-  id, kind: "truth", level: "hard", audience: "any", text: "{you}", ...extra,
+  id,
+  kind: "truth",
+  level: "hard",
+  audience: "any",
+  text: "{you}",
+  ...extra,
 });
 
 test("filtra por nivel y modo", () => {
   const cards = [
-    card("any"), card("pareja", { audience: "couple" }),
-    card("grupo", { audience: "group" }), card("extreme", { level: "extreme" }),
+    card("any"),
+    card("pareja", { audience: "couple" }),
+    card("grupo", { audience: "group" }),
+    card("extreme", { level: "extreme" }),
   ];
   const ids = (level: "hard" | "extreme", mode: "couple" | "group") =>
     eligible(cards, level, mode).map((c) => c.id);
@@ -56,8 +63,13 @@ test("partida completa en cada modo y nivel, con mazos independientes", () => {
   for (const mode of ["couple", "group"] as const) {
     for (const level of ["hard", "extreme"] as const) {
       const game = createDecks(decks, level, mode);
-      for (const [kind, source] of [["truth", decks.truths], ["dare", decks.dares]] as const) {
-        const expected = eligible(source, level, mode).map((c) => c.id).sort();
+      for (const [kind, source] of [
+        ["truth", decks.truths],
+        ["dare", decks.dares],
+      ] as const) {
+        const expected = eligible(source, level, mode)
+          .map((c) => c.id)
+          .sort();
         const seen = expected.map(() => {
           const c = game[kind]();
           assert.ok(c);

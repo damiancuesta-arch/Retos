@@ -10,7 +10,10 @@ test("ids únicos", () => {
 
 test("textos únicos", () => {
   const texts = cards.map((c) => c.text.trim().toLowerCase());
-  assert.deepEqual(texts.filter((t, i) => texts.indexOf(t) !== i), []);
+  assert.deepEqual(
+    texts.filter((t, i) => texts.indexOf(t) !== i),
+    [],
+  );
 });
 
 test("35 cartas por tipo y nivel", () => {

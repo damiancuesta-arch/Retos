@@ -168,3 +168,21 @@ const dares: CardDef[] = [
 ];
 
 export const decks = { truths, dares };
+
+export const NEVER_HAVE_I: string[] = [
+  "llegado tarde a propósito",
+  "cantado en la ducha hoy",
+  "fingido que entendía un chiste",
+  "escrito un mensaje y borrado el chat",
+  "bailado a solas en la cocina",
+  "repetido el mismo conjunto dos días seguidos",
+  "hablado con una mascota como si fuera a responder",
+  "buscado a alguien en redes antes de verle",
+  "comido el último trozo sin preguntar",
+  "ensayado una conversación delante del espejo",
+  "dicho «ya voy» sin moverme del sitio",
+  "reído tanto que me dolió la tripa",
+  "puesto una alarma y vuelto a dormir «cinco minutos»",
+  "fingido que el móvil no tenía batería",
+  "aprendido un baile solo para una fiesta",
+];
