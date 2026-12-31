@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pair-a: #c026d3;
+  --color-pair-b: #e11d78;
+  --color-pair-deep: #86198f;
+  --color-group-a: #1d4ed8;
+  --color-group-b: #38bdf8;
+  --color-group-deep: #1e3a8a;
+  --color-banner: #172554;
+  --color-ink: #0f172a;
+  --color-paper: #f4f6fb;
+  --color-card: #ffffff;
+  --color-muted: #64748b;
+  --color-line: #e2e8f0;
+  --font-display: "Oswald", sans-serif;
+  --font-sans: "Outfit", sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+    overflow-x: hidden;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+    font-family: var(--font-sans);
+    background: #0b1020;
+    color: var(--color-ink);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  input,
+  textarea {
+    font-family: inherit;
+  }
+}
+
+@utility shadow-pair {
+  text-shadow: 0.07em 0.07em 0 var(--color-pair-deep);
+}
+
+@utility shadow-group {
+  text-shadow: 0.07em 0.07em 0 var(--color-group-deep);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.rise {
+  animation: rise 220ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise {
+    animation: none;
+  }
+
+  .wheel-spin {
+    transition: none !important;
+  }
+}
