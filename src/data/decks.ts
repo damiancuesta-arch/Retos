@@ -132,7 +132,7 @@ const dares: CardDef[] = [
   // EXTREME dares (35) - 10 boca/saliva, 25 variadas
   { id: "ed1", kind: "dare", level: "extreme", audience: "any", text: "{you}, ponte de rodillas, abre la boca y deja que {other} te escupa dentro (o escúpele tú)." },
   { id: "ed2", kind: "dare", level: "extreme", audience: "any", text: "{you}, ponte de rodillas y deja que {other} te use la boca con los dedos." },
-  { id: "ed3", kind: "dare", level: "extreme", audience: "any", text: "{you}, tu frase" },
+  { id: "ed3", kind: "dare", level: "extreme", audience: "any", text: "{you}, sujeta a {other} por las muñecas y bésale con lengua hasta que te pida parar." },
   { id: "ed4", kind: "dare", level: "extreme", audience: "any", text: "{you}, deja que {other} te meta dos dedos en la boca hasta el fondo." },
   { id: "ed5", kind: "dare", level: "extreme", audience: "any", text: "{you}, ponte de rodillas y abre la boca esperando que te metan algo." },
   { id: "ed6", kind: "dare", level: "extreme", audience: "any", text: "{you}, deja que {other} te escupa en el pecho o el cuello (o hazlo tú)." },
@@ -181,7 +181,7 @@ export const NEVER_HAVE_I: string[] = [
   "comido el último trozo sin preguntar",
   "ensayado una conversación delante del espejo",
   "dicho «ya voy» sin moverme del sitio",
-  "reído tanto que me dolió la tripa",
+  "reído tanto que me dolía la tripa",
   "puesto una alarma y vuelto a dormir «cinco minutos»",
   "fingido que el móvil no tenía batería",
   "aprendido un baile solo para una fiesta",
