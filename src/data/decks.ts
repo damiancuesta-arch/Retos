@@ -132,7 +132,7 @@ const dares: CardDef[] = [
   // EXTREME dares (35) - 10 boca/saliva, 25 variadas
   { id: "ed1", kind: "dare", level: "extreme", audience: "any", text: "{you}, ponte de rodillas, abre la boca y deja que {other} te escupa dentro (o escúpele tú)." },
   { id: "ed2", kind: "dare", level: "extreme", audience: "any", text: "{you}, ponte de rodillas y deja que {other} te use la boca con los dedos." },
-  { id: "ed3", kind: "dare", level: "extreme", audience: "any", text: "{you}, lame la boca y la lengua de {other} con mucha saliva." },
+  { id: "ed3", kind: "dare", level: "extreme", audience: "any", text: "{you}, tu frase" },
   { id: "ed4", kind: "dare", level: "extreme", audience: "any", text: "{you}, deja que {other} te meta dos dedos en la boca hasta el fondo." },
   { id: "ed5", kind: "dare", level: "extreme", audience: "any", text: "{you}, ponte de rodillas y abre la boca esperando que te metan algo." },
   { id: "ed6", kind: "dare", level: "extreme", audience: "any", text: "{you}, deja que {other} te escupa en el pecho o el cuello (o hazlo tú)." },
